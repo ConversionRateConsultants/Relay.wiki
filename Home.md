@@ -1,10 +1,10 @@
-Welcome to Veins!  
+# Welcome to Veins!  
 
 You’re here probably because of the note we shared with your group.
 
-Whether or not you did, you’re in the right place at the right time.  
+Alright, maybe not but you’re in the right place at the right time.  
 
-So,
+So...
 
 ## What’s Veins?
 
@@ -14,23 +14,20 @@ If you’re a network marketer, you know what this means in monetary terms.
 If you don't know, it means...
 
 - You don’t need spend your time, energy and resources trying to get more people to join your network. 
-- You only register one person who has signed up behind you (your follower) ...and you'll start earning right away.
 - You get a powerful tool that handles everything for you automatically while you enjoy your life.
 - Your rise to the top of your network is quicker and effortless.
 - You enjoy compensations from every level in your network...without the hassles.
 
 ## The Most Unique Benefits  
 
-The thing that makes Veins so comfortable-to-use and effective are  
+Veins is so comfortable-to-use and effective because it allows you  
 
-1. You can sign up on Veins without having to register with any network until you're ready.  
+1. To sign up and assess any network without having to register with any network until you're ready.  
 
-2. You can sign up for two or more networks and compare the level of interest people have in each network by monitoring the number of people signing up after you on each of those networks.  
+2. To sign up for multiple networks and compare the levels of interest people have in each network by monitoring the number of people signing up after you on each of those networks, so you can decide which one(s) to go ahead and register with.  
 
-3. Being able to compare networks you're considering helps you decide which one you should go ahead and register in.  
+3. To decide to not register in any network, and sign out.  
 
-4. You can decide to not register in any network, and sign out.  
+The Veins concept eliminates 100% of the workload for network marketers.  
 
-This recruiting concept eliminates 100% of the workload for network marketers.  
-
-See [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/) before signing up. or [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start preparing to join a network!
+See [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/) before signing up or [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start preparing to join a network!
