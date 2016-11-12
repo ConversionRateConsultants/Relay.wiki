@@ -1,0 +1,22 @@
+How to Register the Person Following You
+
+To register the person behind you, open the vine branch, then
+
+1. Copy out the person’s name, phone number and vein number. 
+
+2. Then pay the registration fee required by the network into the network’s bank account. 
+*You can make the payment via cash deposit or wireless bank transfer.
+
+That’s it.
+
+Rules of Registration:
+When you receive a notification from Veins Admin that you are next in line for registration, and you suddenly change your mind about getting registered, all you need do is notify Veins Admin that you want to sign out and you will be signed out immediately. 
+
+Note: You will have to notify the Admin within at least 6 hours of receiving the notification that you are in line for registration. 
+This will enable us to move the person behind you into your position as the next in line to the person in front of you. 
+
+What happens if I don’t notify Admin within 6 hours:
+You will be automatically registered by the person in front of you and you will receive a notification from Admin that ou have been registered.
+And, if you don’t register the person behind you within 6 hours of receiving a notification that the person in front of you has registered you, you will automatically be moved to an inactive vein branch. Which means no person will be registered behind you.
+ 
+If this happens, and you may never be re-instated to an active vein branch for registration, at least for another 6 months.
