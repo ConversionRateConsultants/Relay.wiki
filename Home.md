@@ -1,8 +1,11 @@
 # Welcome to Veins!  
 
-You’re here probably because of the note we shared with your group.
+To enjoy networking, you need to be able to earn residual income without spending time and energy looking for more people to recruit. This has been every network marketer's fantasy, except that Veins is no fantasy – it’s real.
+It's the tool that helps you live that fantasy.  
 
-Alright, maybe not but you’re in the right place at the right time.  
+If you’re here because of the note we shared with your group, then you just made an important decision!
+
+If you didn't see the note, you’re in the right place at the right time.  
 
 So...
 
