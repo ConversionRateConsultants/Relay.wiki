@@ -9,14 +9,14 @@ So...
 ## What’s Veins?
 
 It's a simple tool that spares you the hassles of trying to recruit people into your referral network.  
-If you’re a network marketer, you know what this means in monetary terms.  
+If you’re a network marketer, you know what this means in income terms.  
 
 If you don't know, it means...
 
-- You don’t need spend your time, energy and resources trying to get more people to join your network. 
-- You get a powerful tool that handles everything for you automatically while you enjoy your life.
-- Your rise to the top of your network is quicker and effortless.
-- You enjoy compensations from every level in your network...without the hassles.
+- You don’t need to spend your time, energy and resources trying to get more people to join your network. 
+- You get a powerful tool that handles everything for you automatically... while you enjoy your life.
+- You rise to the top of your network much quicker and effortlessly...without having to follow up your downlinks.
+- You qualify for compensations from every level in your network... without trying.
 
 ## The Most Unique Benefits  
 
