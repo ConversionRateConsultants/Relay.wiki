@@ -2,13 +2,13 @@
 
 1. You simply click [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) and fill the sign up form; then wait for your turn to get registered. 
 
-> Completing your sign up secures your position in the network you selected in the sign up form. 
-So, there’s no need to worry about someone behind you getting registered before you. 
-All you need do is set aside the fee required by the network. 
+> When you sign up, you secure your position on the network you selected in the sign up form. 
+So, there’s no need to worry about someone behind you getting registered before you.  
+All you need do is set aside the registration fee required by the network. 
 
 2. You’ll be given a Vein number on completing your sign up.
 
-## Getting Registered In The Network You Signed Up On
+## Getting Registered In The Network You Signed Up For
 
 1. Once it’s your turn to get registered, and the person in front of you registers you with his/her own money. 
 
