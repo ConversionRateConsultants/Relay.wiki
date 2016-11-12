@@ -24,14 +24,10 @@ It's that simple.
 
 ### A Few Things You May Want To Do After Registration
 
-To be able to earn residual income without spending time and energy looking for more people to recruit has been every networker's fantasy, except that Veins is no fantasy – it’s real.
-It's the tool that helps you live that fantasy.
+After you’ve been registered, you can always compare the identity of every person registered under you in your network with the identity of every person lined up behind you in your vein. 
 
-1. After you’ve been registered, you can always compare the identity of every person registered under you in your network with the identity of every person lined up behind you in your vein. 
-
-The reason we want you to do these checks is so you will be convinced that Veins is 100% secure – no one can steal any person already signed up behind you, whether it's the person directly behind you or the 1millionth person behind you.  
-
-That's the reason you should get signed up now!
+The reason we want you to do these checks is so you will be convinced that   
+> Veins is 100% secure – no one can steal any person already signed up behind you, whether it's the person directly behind you or the 1millionth person behind you.  
 
 You can now [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) to get started.  
 
