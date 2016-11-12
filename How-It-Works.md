@@ -6,7 +6,7 @@
 So, there’s no need to worry about someone behind you getting registered before you.  
 All you need do is set aside the registration fee required by the network. 
 
-2. You’ll be given a Vein number on completing your sign up.
+You’ll be given a Vein number on completing your sign up.
 
 ## Getting Registered In The Network You Signed Up For
 
@@ -14,9 +14,9 @@ All you need do is set aside the registration fee required by the network.
 
 2. Then you register the person behind you with your own money and that’s all the work you’ll ever have to do. 
 
-3. Once you're registered, the network will send your login details – username and password – to your phone number.  
+Once you're registered, the network will send your login details – username and password – to your phone number.  
 
-Then you can just sit back and start collecting compensations with every new level you attain in your network.
+After that, you can just sit back and start collecting compensations with every new level you attain in your network.
 
 It's that simple.  
 
