@@ -1,10 +1,14 @@
 ## How to Register the Person Following You
 
-To register the person behind you, go to View My Vein, then
+To register the person behind you,  
 
-1. Copy out the person’s name, phone number and vein number. 
+1. Go to Projects  
 
-2. Then pay the registration fee required by the network into the network’s bank account.  
+2. Then select the network you're registered with
+
+3. Copy out the person’s name, phone number and vein number. 
+
+4. Then pay the registration fee required by the network into the network’s bank account.  
 
 > You can make the payment via cash deposit or wireless bank transfer.
 
