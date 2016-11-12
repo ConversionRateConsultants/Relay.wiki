@@ -32,4 +32,8 @@ The reason we want you to do these checks is so you will be convinced that Veins
 
 You can also compare screenshots from both your network's dashboard and your vein branch. This will help you assure family and friends that Veins is secure.
 
-You can now click the Sign up button above to get started.
+You can now click the Sign up button above to get started.  
+
+Note: Sign up is free. You don’t pay anything to use the tool for life. 
+
+You don’t have to register with the network you signed up on, if you don’t intend joining anytime soon. That means you can sign out anytime you want, without registering with any network.
