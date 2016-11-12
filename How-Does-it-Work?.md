@@ -4,7 +4,7 @@
 
 1. You simply click [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) and fill the sign up form; then wait for your turn to get registered. 
 
-*Completing your sign up secures your position in the network you selected in the sign up form, which means no one signed up behind you can register before you. 
+> *Completing your sign up secures your position in the network you selected in the sign up form, which means no one signed up behind you can register before you. 
 So, there’s no need to worry about someone behind you getting registered before you. 
 All you need do is set aside the fee required by the network. 
 
