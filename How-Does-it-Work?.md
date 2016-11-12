@@ -20,7 +20,6 @@ Getting Registered on the network you signed up on:
 Then you can just sit back and start collecting compensations with every new level you attain in your network.
 
 It's that simple.  
-![Vein Screenshot1](https://photos.google.com/photo/AF1QipMrgJqmcOY5NnYz-FhgGLczTDug2nslS1K8GeOd)
 
 Things You May Wish To Do After Registration
 
