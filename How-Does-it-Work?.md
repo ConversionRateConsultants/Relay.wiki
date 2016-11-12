@@ -20,6 +20,7 @@ Getting Registered on the network you signed up on:
 Then you can just sit back and start collecting compensations with every new level you attain in your network.
 
 It's that simple.  
+
 ![github projects feature](https://i0.wp.com/liftux.com/wp-content/uploads/2014/07/feature-dnd-columns-small.gif)
 
 Things You May Wish To Do After Registration
