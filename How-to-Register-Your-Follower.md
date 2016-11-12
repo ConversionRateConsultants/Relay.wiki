@@ -1,6 +1,8 @@
 ## How to Register the Person Following You
 
-To register the person behind you,  
+The person who signed up next after you is your follower and can be seen directly under you in your vein branch.  
+
+To register your follower,  
 
 1. Go to Projects  
 
@@ -25,6 +27,6 @@ This will enable us to move the person behind you into your position as the next
 
 You will be automatically registered by the person in front of you and you will receive a notification from Admin that you have been registered.  
 
-If after you've been notified of your registration, you fail to register your follower within the allotted time (usually 6 hours), then you will automatically be moved to an inactive vein branch, which means no person will be registered behind you.
+If after you've been notified of your registration, you fail to register your follower, then you will automatically be moved to an inactive vein branch, which means no person will be registered behind you.
  
 > If this happens, and you may never be moved back into an active vein branch for registration, at least for another 6 months.
