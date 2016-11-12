@@ -8,7 +8,7 @@ So,
 
 ## What’s Veins?
 
-It's a simple tool that spares you the hassles of trying to recruit other people into your referral network.  
+It's a simple tool that spares you the hassles of trying to recruit people into your referral network.  
 If you’re a network marketer, you know what this means in monetary terms.  
 
 If you don't know, it means...
@@ -22,6 +22,7 @@ If you don't know, it means...
 ## The Most Unique Benefits  
 
 The thing that makes Veins so comfortable-to-use and effective are  
+
 1. You can sign up on Veins without having to register with any network until you're ready.  
 
 2. You can sign up for two or more networks and compare the level of interest people have in each network by monitoring the number of people signing up after you on each of those networks.  
@@ -31,4 +32,5 @@ The thing that makes Veins so comfortable-to-use and effective are
 4. You can decide to not register in any network, and sign out.  
 
 This recruiting concept eliminates 100% of the workload for network marketers.  
-See [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/) before signing up. or [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start preparing to join a newtork!
+
+See [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/) before signing up. or [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start preparing to join a network!
