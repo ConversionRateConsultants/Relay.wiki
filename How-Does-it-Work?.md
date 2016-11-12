@@ -2,7 +2,7 @@ How it Works
 
 Getting Signed Up:
 
-1. You simply click the Sign Up button above and sign up on any network you’ve chosen and then wait for your turn to get registered. 
+1. You simply click [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) and fill the sign up form; then wait for your turn to get registered. 
 
 *Signing up secures your position on the network, which means no one signed up behind you can register before you. 
 So, there’s no need to worry or get impatient. 
