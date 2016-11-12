@@ -1,28 +1,32 @@
 Welcome to Veins!  
 
-You’re here probably because you saw the note we shared with you on your group’s timeline, and also read our tool’s Top Secrets.
+You’re here probably because of the note we shared with your group.
 
-Whether or not you did, you’re still on the right page at the right time. You can visit the links above later to see the things I shared therein.
+Whether or not you did, you’re in the right place at the right time.  
 
-What’s Veins about?
+So,
 
-It's a simple tool that helps network marketers recruit other people on their networks without having to do any prospecting, recruiting and follow ups. If you’re a network marketer, you know that’s a simple yet very powerful tool.
+What’s Veins?
 
-Basically…
-- You don’t need to chase after people everyday to convince them to join your network. 
-- You only register one person the tool has signed up behind you...and you'll start earning right away.
-- You can see any person behind you whenever you log in after signing up. 
-- That person does the same with the next person… and so on.
-- The tool handles everything else automatically.
+It's a simple tool that spares you the hassles of trying to recruit other people into your referral network.  
+If you’re a network marketer, you know what this means in monetary terms.  
 
-The thing that makes Veins so comfortable-to-use and effective is that you can see the number of people who are interested in joining the same network you’re already registered on, or you’re still considering to register on. 
+If you don't know, it means...
 
-That way, you can choose which network that has more people joining it and then register on the network to enable you move up fast through higher earning levels in the network. 
+- You don’t need spend your time, energy and resources trying to get more people to join your network. 
+- You only register one person who has signed up behind you (your follower) ...and you'll start earning right away.
+- You get a powerful tool that handles everything for you automatically while you enjoy your life.
 
-The recruiting concept behind the tool takes 100% of the workload out of prospecting or referring, whichever you call it. 
+The Most Unique Benefits  
 
-It’s so simple that after you get registered on a network of your choice, you only need to get the person signed up directly behind you to register – you don’t have to go looking for 2 or 4 or 6 or more people to bring in from elsewhere to join your network. 
+The thing that makes Veins so comfortable-to-use and effective are  
+1. You can sign up on Veins without having to register with any network until you're ready. 
+2. You can sign up for two or more networks and compare the level of interest people have in each network by monitoring the number of people signing up after you on each of those networks
+3. Being able to compare networks you're considering helps you decide which one you should go ahead and register in.
+4. You can decide to not register in any network, and sign out.  
 
-Veins has that taken care of, so you never need to prospect for a single person. The only exception is only if you enjoy prospecting – in that case, you’re free to bring in as many people as you can through your own efforts, and introduce them to Veins.
+This recruiting concept eliminates 100% of the workload for network marketers. See [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/) before signing up.  
+
+OR
 
 You can [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start earning your compensations right away!
