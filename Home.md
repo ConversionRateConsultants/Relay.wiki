@@ -25,4 +25,4 @@ It’s so simple that after you get registered on a network of your choice, you 
 
 Veins has that taken care of, so you never need to prospect for a single person. The only exception is only if you enjoy prospecting – in that case, you’re free to bring in as many people as you can through your own efforts, and introduce them to Veins.
 
-You can Sign up now, and start earning your compensations right away!
+You can [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start earning your compensations right away!
