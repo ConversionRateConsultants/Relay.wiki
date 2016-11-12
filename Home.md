@@ -18,7 +18,7 @@ If you don't know, it means...
 - You rise to the top of your network much quicker and effortlessly...without having to follow up your downlinks.
 - You qualify for compensations from every level in your network... without trying.
 
-## The Most Unique Benefits  
+## The Most Powerful Recruiting Concept  
 
 Veins is so comfortable-to-use and effective because it allows you  
 
