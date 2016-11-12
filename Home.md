@@ -1,4 +1,4 @@
-Welcome to the Veins!  
+Welcome to Veins!  
 
 You’re here probably because you saw the note we shared with you on your group’s timeline, and also read our tool’s Top Secrets.
 
