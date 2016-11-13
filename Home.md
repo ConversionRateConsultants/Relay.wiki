@@ -20,7 +20,9 @@ If you don't know, it means...
 - You don’t need to spend your time, energy and resources trying to get more people to join your network. 
 - You get a powerful tool that handles everything for you automatically... while you enjoy your life.
 - You rise to the top of your network much quicker and effortlessly...without having to follow up your downlinks.
-- You qualify for compensations from every level in your network... without trying.
+- You qualify for compensations from every level in your network... without trying.  
+
+![https://www.google.com.ng/search?q=github+projects+features&biw=1366&bih=600&site=webhp&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiDrNyD4aTQAhVlDsAKHSh1CgQQ_AUIBigB#q=github%20projects%20features&tbm=isch&tbs=rimg%3ACe20oqtpe93rIjjOHDi0N0fp0XvMrndr6ldZIf9wy1JCBHZ33xqukbr7jgPnSXC-swDUclsb0sX0EqF6YCYcXi4slioSCc4cOLQ3R-nREUX7XxY0vwvnKhIJe8yud2vqV1kRI-QAatcIGBgqEgkh_13DLUkIEdhEEp0AaceRL0yoSCXffGq6RuvuOEZvDp9agyw4dKhIJA-dJcL6zANQR_1b4tn1dWqdEqEglyWxvSxfQSoRGBRLQmHfXbkyoSCXpgJhxeLiyWEYGH1ay8yXSS&imgrc=p8GtFwAFDkoFmM%3A](https://camo.githubusercontent.com/add1278c56a9764a57f83b44daf8013dcba53dbc/68747470733a2f2f643165393736776f6637716370352e636c6f756466726f6e742e6e65742f76312f696d616765732f6d61726b6574696e672f666561747572652d2d646e642d61737369676e2d2d736d616c6c2e676966)
 
 
 ## The Most Powerful Recruiting Concept  
