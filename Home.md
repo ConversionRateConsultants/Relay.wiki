@@ -26,7 +26,7 @@ Veins takes care of both so you can enjoy the benefits of network marketing from
 
 ###How does this help?
 
-In simple terms, Veins helps you...
+In simple terms, you...
 
 - Avoid wasting your time and other people's time trying to drag them into your network. 
 - Enjoy the free you devote to other productive activities, like _selling_.  
@@ -38,28 +38,28 @@ If all of this makes networking sound like a lazy man's ticket to riches, then y
 
 What really determines whether you get rich will be the things you do with the money you earn from your network. Network marketing WILL NOT MAKE YOU RICH !!  
 
-On the other hand, Veins takes 100% of the networking workload off you -- _It gives you freedom_.  
+On the other hand, Veins takes 100% of the networking workload off you -- _giving you freedom_.  
 
 ###How?  
 
-Veins strictly focuses on **_Networking_** you with other people so that you can focus on _**Marketing & Selling**_ your network's products or services to them, _**which is where 70 percent of every legitimate network's revenue should be generated from to be able to continue paying its networkers**_.  
+Veins strictly focuses on **_Networking_** you with other people so that you can focus on _**Marketing & Selling**_ your network's products or services to them.  
 
-So...  
+So, then...  
 
-###What's your No. 1 job as a network marketer, then?
+###What's your No. 1 job as a network marketer?
 
 _Sell._  
 
 * If your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
 
 In the same vein,  
-* if your network provides services for example, entrepreneurship training or skills acquisitions workshops, then you should be selling the opportunity to acquire entrepreneurship and business skills, and not just the opportunity to join your network.  
+* If your network provides services for example, entrepreneurship training or skills acquisitions workshops, then those are the opportunities you should be selling, and not just the opportunity to join your network.  
 
-This is so important because before we came up with our platform, network marketers have had to be involved in prospecting and recruiting activities full time to be able to earn any income at all.  
+This is so important because network marketers still believe they have had to prospect and recruit, all the time, to stand a chance of earning any income at all.  
 
-So many prospecting activities leaves network marketers little time and energy to do the actual sales that can generates huge revenues for their network marketing companies and more income for themselves.  
+>##_Veins is more than a ticket to riches; it represents freedom_  
 
->##_Veins is more than a ticket to riches; it gives you freedom_  
+The problem with this manual networking model is that network marketers are always left little time and energy to do the actual sales that can generates huge revenues for their network marketing companies and totally sky-rocket their individual income without depending on new entrants.  
 
 But...  
 
@@ -69,15 +69,15 @@ If you're not sure what a network marketing company is selling, then find out.
 
 **What if the quality or prices of their products/services are not that competitive?**  
 
-If you believe not many people would want to keep buying and using their products or services, then don't join the network. Such networks are generally regarded as illegal pyramids or ponzi schemes.  
+If you believe not many people would want to keep buying and using their products or services, then don't join the network. Such networks are also classified as illegal pyramids or ponzi schemes.  
 
-> ### 70 percent or more of the growth of a legitimate network marketing company is driven by marketable products and services, and not by funds generated from new people joining the network.  
+> ### 70 percent or more of the growth of a legitimate network marketing company is driven by marketable products and services, and not by the funds collected from new people joining the network.  
 
-The true nature of most ponzi schemes is cloaked under some product or service, but like it always does, the false growth stops, and a greater number of the people - more that 87 percent of the network - lose out.  
+The true nature of most ponzi schemes is cloaked under some pretentious product or service offer but, as always, the false growth stops, and a greater number of the people - more that 87 percent of the network - lose out entirely.  
 
 **Fortunately for our platform's users...**  
 
-We've done something in that regard to save you such future regrets --- we limited your choice of networks only to those we have found to have met the international legal requirements for operating a multilevel marketing company.  
+We've done something in that regard to save you such future regrets --- we limited your choice of networks only to those that meet the international legal requirements for operating a multilevel marketing company.  
 
 So, you're in good hands with Veins.
 
@@ -86,9 +86,9 @@ Here's a screenshot of what our platform looks like with our users:
 ![https://www.google.com.ng/search?q=github+projects+features&biw=1366&bih=600&site=webhp&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiDrNyD4aTQAhVlDsAKHSh1CgQQ_AUIBigB#q=github%20projects%20features&tbm=isch&tbs=rimg%3ACe20oqtpe93rIjjOHDi0N0fp0XvMrndr6ldZIf9wy1JCBHZ33xqukbr7jgPnSXC-swDUclsb0sX0EqF6YCYcXi4slioSCc4cOLQ3R-nREUX7XxY0vwvnKhIJe8yud2vqV1kRI-QAatcIGBgqEgkh_13DLUkIEdhEEp0AaceRL0yoSCXffGq6RuvuOEZvDp9agyw4dKhIJA-dJcL6zANQR_1b4tn1dWqdEqEglyWxvSxfQSoRGBRLQmHfXbkyoSCXpgJhxeLiyWEYGH1ay8yXSS&imgrc=p8GtFwAFDkoFmM%3A](https://camo.githubusercontent.com/add1278c56a9764a57f83b44daf8013dcba53dbc/68747470733a2f2f643165393736776f6637716370352e636c6f756466726f6e742e6e65742f76312f696d616765732f6d61726b6574696e672f666561747572652d2d646e642d61737369676e2d2d736d616c6c2e676966)  
 
 
-## The Most brilliant Sponsorship Concept  
+## The Most brilliant Sponsorship Concept...at your fingertips  
 
-The Veins platform is absolutely amazing in the way it has helped most people handle their issues with network marketing, the most important being that assurance that they will get back, at least, the money they put in.  
+The Veins platform is absolutely amazing in the way it has helped most people handle their issues with network marketing, the most important being that they're convinced that they will get back, at least, the money they put in.  
 
 **How did a mere platform like Veins accomplish such a feat?**  
 
