@@ -57,7 +57,7 @@ In the same vein,
 
 This is so important because before we came up with our platform, network marketers have had to be involved in prospecting and recruiting activities full time to be able to earn any income at all.  
 
-So much prospecting activities leaves network marketers little time and energy to do the one thing that can generates huge revenues for their network marketing companies and more income for themselves.  
+So many prospecting activities leaves network marketers little time and energy to do the actual sales that can generates huge revenues for their network marketing companies and more income for themselves.  
 
 >##_Veins is more than a ticket to riches; it gives you freedom_  
 
@@ -73,11 +73,11 @@ If you believe not many people would want to keep buying and using their product
 
 > ### 70 percent or more of the growth of a legitimate network marketing company is driven by marketable products and services, and not by funds generated from new people joining the network.  
 
-The true nature of most ponzi schemes is cloaked under some product or service, but sooner or later the false growth will stop, and a greater number of the people - more that 87 percent of the network - will lose out.  
+The true nature of most ponzi schemes is cloaked under some product or service, but like it always does, the false growth stops, and a greater number of the people - more that 87 percent of the network - lose out.  
 
 **Fortunately for our platform's users...**  
 
-We've done something to save you such future regrets --- we limited your choice of networks only to those we have found to have met the international legal requirements for operating a multilevel marketing company.  
+We've done something in that regard to save you such future regrets --- we limited your choice of networks only to those we have found to have met the international legal requirements for operating a multilevel marketing company.  
 
 So, you're in good hands with Veins.
 
@@ -88,7 +88,11 @@ Here's a screenshot of what our platform looks like with our users:
 
 ## The Most brilliant Sponsorship Concept  
 
-Our sponsorship concept is really amazing because of the way it takes care of people who have trust issues.    
+The Veins platform is absolutely amazing in the way it has helped most people handle their issues with network marketing, the most important being that assurance that they will get back, at least, the money they put in.  
+
+**How did a mere platform like Veins accomplish such a feat?**  
+
+Here's how:
 
 * Veins allows you to sign up without committing to the registration process of any network.  
 
@@ -100,8 +104,8 @@ Our sponsorship concept is really amazing because of the way it takes care of pe
 
 * If, on the other hand, you decide not to register with any network, you simply message us and we'll sign you out.  
 
-That's all there is to using Veins.  
+That's all there is to using Veins to work wonders in your network marketing business.  
+
+[Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now.  
 
 Learn more about [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/)  
-
-[Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start comparing as many networks you are considering!
