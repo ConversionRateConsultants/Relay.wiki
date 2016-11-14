@@ -8,33 +8,39 @@ So...
 
 ## What’s Veins?
 
-Veins is a sponsorship aid platform for network marketers. It is not a network marketing company.  
+Veins is a sponsorship aid platform for network marketers.  
 
-It helps you join any network of your choice using sponsorship methods that save you money and time.  
+It is not a network marketing company like H2i, G-Circle and the lot.  
+
+Veins sponsors you into any network of your choice to save you money and time.  
 
 ###What does that mean?  
 
-Basically, that means you don't have to come up with the registration fee if you don't want to.  
+Basically, that means...  
 
-It also means you don't have to bother bringing people into your network by yourself if you don't want to.  
+* You don't have to come up with the registration fee if you don't want to, and  
+
+* You don't have to bother bringing people into your network by yourself if you don't want to.  
+
+The idea is to allow you enjoy the benefits of network marketing without doing much prospecting work.  
 
 ###How does this help?
-  
-The basic idea is to help you enjoy the benefits of network marketing without the stress work.  
 
 In simple terms, Veins helps you...
 
-- Avoid wasting other people's time trying to drag them into your network. 
-- Enjoy your free time doing other useful things.  
+- Avoid wasting your time and other people's time trying to drag them into your network. 
+- Enjoy the free you devote to other productive activities, like _selling_.  
 - Grow your downline with more people who fall in line behind you... of their own free will.
-- Move to the top of your network much quicker and effortlessly...without trying to recruit.  
-- Earn income...without putting up the registration fee or initial donation.  
+- Climb to the top of your network much quicker and effortlessly...without really trying.  
+- Earn income...without having to engage in so many unnecessary networking activities.  
 
-If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point because what determines whether or not you get rich are the things you do with the money you earn from your network.  
+If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point!  
+
+What really determines whether you get rich are the things you do with the money you earn from your network.  
 
 Network marketing WILL NOT MAKE YOU RICH !!  
 
-On the other hand, Veins takes 100% of the networking workload off you; It gives you freedom.  
+On the other hand, Veins takes 100% of the networking workload off you -- _It gives you freedom_.  
 
 ###How?  
 
@@ -42,32 +48,40 @@ Veins takes care of the **_Networking_** to enable you focus on the _**Marketing
 
 So...  
 
-###What's your No. 1 job as a network marketer?
+###What's your No. 1 job as a network marketer, then?
 
-Sell. Sell. Sell.  
+_Sell. Sell. Sell._  
 
 * If your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
 
 In the same vein,  
 * if your network provides services for example, entrepreneurship training or skills acquisitions workshops, then you should be selling the opportunity to acquire entrepreneurship and business skills, and not just the opportunity to join your network.  
 
-This is so important because before we came up with our platform, network marketers have had to be involved in prospecting and recruiting activities full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
+This is so important because before we came up with our platform, network marketers have had to be involved in prospecting and recruiting activities full time to be able to earn any income at all.  
 
-> ##_Veins is more than a ticket to riches; it gives you freedom_  
+This left them little time and energy to do the actual thing that generates more revenue for their network marketing companies and more income, in huge bonuses, for them.  
 
-So...  
+    > ##_Veins is more than a ticket to riches; it gives you freedom_  
 
-**Tip**: If you're not sure what a network marketing company is selling, then find out.  
+But...  
 
-And if what they're selling doesn't seem like something people would want to keep buying and using, then don't join the network.  
+**I'm not really sure what it is they sell.**  
 
-Such networks are known as pyramid schemes or ponzi schemes because 70 percent or more of their growth isn't driven by marketable products and services but on donations or registration fees collected from new people joining the network.  
+If you're not sure what a network marketing company is selling, then find out.  
 
-What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later - more that 87 percent of the network - will lose their registration fees.  
+**What if the quality or prices of their products/services are not that competitive?**  
 
-Fortunately for our platform's users, we've done something to help you avoid such a mistake --- we have limited your choice of networks to only network marketing companies we have found to have met the international legal requirements for operating a multilevel marketing network.  
+If you believe people would want to keep buying and using their products or services, then don't join the network.  
 
-That noted...
+**Note**: Such networks are known as illegal pyramids or ponzi schemes because 70 percent or more of their growth isn't driven by marketable products and services but on donations or registration fees collected from new people joining the network.  
+
+What this means is that even though their real nature is cloaked under some product or service, sooner or later the false growth will stop, and a greater number of the people - more that 87 percent of the network - will lose out.  
+
+**Fortunately for our platform's users...**  
+
+We've done something to save you such future regrets --- we limited your choice of networks only to those we have found to have met the international legal requirements for operating a multilevel marketing company.  
+
+So, you're in good hands with Veins.
 
 Here's a screenshot of what our platform looks like with our users: 
 
