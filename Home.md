@@ -1,6 +1,6 @@
 # Welcome to Veins!  
 
-You’re at the right place at the right time.  
+You’re just at the right place at the right time.  
 
 We'll quickly get down to business.
 
@@ -12,17 +12,17 @@ Veins is a sponsorship aid platform for network marketers.
 
 It is not a network marketing company like H2i, G-Circle and the lot.  
 
-Veins sponsors you into any network of your choice to save you money and time.  
+What Veins does is sponsor you into any network of your choice to save you money and time.  
 
 ###What does that mean?  
 
 Basically, that means...  
 
-* You don't have to come up with the registration fee if you don't want to, and  
+* You _don't have to_ come up with the registration fee if you don't want to, and  
 
-* You don't have to bother bringing people into your network by yourself if you don't want to.  
+* You _don't have to_ bother bringing people into your network if you don't want to.  
 
-The idea is to allow you enjoy the benefits of network marketing without doing much prospecting work.  
+Veins takes care of both so you can enjoy the benefits of network marketing from Day 1.  
 
 ###How does this help?
 
@@ -36,15 +36,13 @@ In simple terms, Veins helps you...
 
 If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point!  
 
-What really determines whether you get rich are the things you do with the money you earn from your network.  
-
-Network marketing WILL NOT MAKE YOU RICH !!  
+What really determines whether you get rich will be the things you do with the money you earn from your network. Network marketing WILL NOT MAKE YOU RICH !!  
 
 On the other hand, Veins takes 100% of the networking workload off you -- _It gives you freedom_.  
 
 ###How?  
 
-Veins takes care of the **_Networking_** to enable you focus on the _**Marketing & Sales**_, which is where 70 percent of every legitimate network's revenue should be generated from to be able to continue paying its networkers.  
+Veins strictly focuses on **_Networking_** you with other people so that you can focus on _**Marketing & Selling**_, your network's products or services to them, _which is where 70 percent of every legitimate network's revenue should be generated from to be able to continue paying its networkers_.  
 
 So...  
 
@@ -61,7 +59,7 @@ This is so important because before we came up with our platform, network market
 
 This left them little time and energy to do the actual thing that generates more revenue for their network marketing companies and more income, in huge bonuses, for them.  
 
-    > ##_Veins is more than a ticket to riches; it gives you freedom_  
+    ##>_Veins is more than a ticket to riches; it gives you freedom_  
 
 But...  
 
