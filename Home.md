@@ -8,17 +8,19 @@ So...
 
 ## What’s Veins?
 
-Veins is a sponsorship aid platform for network marketers. It is not a network.  
+Veins is a sponsorship aid platform for network marketers. It is not a network marketing company.  
 
 It helps you join any network of your choice using sponsorship methods that save you money and time.  
 
 ###How does that help?  
 
-Basically, it means you don't have to try to recruit people into your network by yourself.  
-  
-The basic idea is to give you the benefits of network marketing without the stress work.  
+Basically, this means you don't have to come up with the registration fee if you don't want to.  
 
-In simple terms, here's what it means...
+It means you don't have to try to recruit people into your network by yourself if you don't want to.  
+  
+The basic idea is to help you enjoy the benefits of network marketing without the stress work.  
+
+In simpler terms, here's what it means...
 
 - You don’t waste other people's time trying to get them into your network. 
 - You enjoy your free time doing other useful things.  
