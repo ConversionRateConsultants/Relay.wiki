@@ -8,7 +8,7 @@ So...
 
 ## What’s Veins?
 
-Veins is a sponsorship aid platform for network marketers.  
+Veins is a sponsorship aid platform designed to help network marketers.  
 
 It is not a network marketing company like H2i, G-Circle and the lot.  
 
@@ -34,7 +34,7 @@ In simple terms, Veins helps you...
 - Climb to the top of your network much quicker and effortlessly...without really trying.  
 - Earn income...without having to engage in so many unnecessary networking activities.  
 
-If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point!  
+If all of this makes networking sound like a lazy man's ticket to riches, then you've missed the point!  
 
 What really determines whether you get rich will be the things you do with the money you earn from your network. Network marketing WILL NOT MAKE YOU RICH !!  
 
@@ -42,13 +42,13 @@ On the other hand, Veins takes 100% of the networking workload off you -- _It gi
 
 ###How?  
 
-Veins strictly focuses on **_Networking_** you with other people so that you can focus on _**Marketing & Selling**_, your network's products or services to them, _which is where 70 percent of every legitimate network's revenue should be generated from to be able to continue paying its networkers_.  
+Veins strictly focuses on **_Networking_** you with other people so that you can focus on _**Marketing & Selling**_ your network's products or services to them, _**which is where 70 percent of every legitimate network's revenue should be generated from to be able to continue paying its networkers**_.  
 
 So...  
 
 ###What's your No. 1 job as a network marketer, then?
 
-_Sell. Sell. Sell._  
+_Sell._  
 
 * If your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
 
@@ -57,9 +57,9 @@ In the same vein,
 
 This is so important because before we came up with our platform, network marketers have had to be involved in prospecting and recruiting activities full time to be able to earn any income at all.  
 
-This left them little time and energy to do the actual thing that generates more revenue for their network marketing companies and more income, in huge bonuses, for them.  
+So much prospecting activities leaves network marketers little time and energy to do the one thing that can generates huge revenues for their network marketing companies and more income for themselves.  
 
-    ##>_Veins is more than a ticket to riches; it gives you freedom_  
+>##_Veins is more than a ticket to riches; it gives you freedom_  
 
 But...  
 
@@ -69,11 +69,11 @@ If you're not sure what a network marketing company is selling, then find out.
 
 **What if the quality or prices of their products/services are not that competitive?**  
 
-If you believe people would want to keep buying and using their products or services, then don't join the network.  
+If you believe not many people would want to keep buying and using their products or services, then don't join the network. Such networks are generally regarded as illegal pyramids or ponzi schemes.  
 
-**Note**: Such networks are known as illegal pyramids or ponzi schemes because 70 percent or more of their growth isn't driven by marketable products and services but on donations or registration fees collected from new people joining the network.  
+> ### 70 percent or more of the growth of a legitimate network marketing company is driven by marketable products and services, and not by funds generated from new people joining the network.  
 
-What this means is that even though their real nature is cloaked under some product or service, sooner or later the false growth will stop, and a greater number of the people - more that 87 percent of the network - will lose out.  
+The true nature of most ponzi schemes is cloaked under some product or service, but sooner or later the false growth will stop, and a greater number of the people - more that 87 percent of the network - will lose out.  
 
 **Fortunately for our platform's users...**  
 
