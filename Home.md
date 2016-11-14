@@ -29,35 +29,33 @@ Veins takes care of both so you can enjoy the benefits of network marketing from
 In simple terms, you...
 
 - Avoid wasting your time and other people's time trying to drag them into your network. 
-- Enjoy the free you devote to other productive activities, like _selling_.  
+- Enjoy the free you devote to other productive activities.  
 - Grow your downline with more people who fall in line behind you... of their own free will.
 - Climb to the top of your network much quicker and effortlessly...without really trying.  
 - Earn income...without having to engage in so many unnecessary networking activities.  
 
-If all of this makes networking sound like a lazy man's ticket to riches, then you've missed the point!  
+If all of this makes networking sound like a lazy man's ticket to riches, then you missed the point!  
 
-What really determines whether you get rich will be the things you do with the money you earn from your network. Network marketing WILL NOT MAKE YOU RICH !!  
+By the way, it's how you manage the income you earn from your network that will determine whether you get rich. Network marketing WILL NOT MAKE YOU RICH !!  
 
 On the other hand, Veins takes the huge networking workload off you -- _giving you 100% freedom_.  
 
-###How?  
-
-Veins strictly focuses on **_Networking_** you with other people so that you can focus on _**Marketing & Selling**_ your network's products or services to them.  
-
 So, then...  
 
-###What's your No. 1 job as a network marketer?
+###What do you do with all that freedom?  
 
 _Sell._  
+
+Veins strictly focuses on **_Networking_** you with other people so that you can focus on _**Marketing & Selling**_ your network's products or services to them.  
 
 * If your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
 
 In the same vein,  
 * If your network provides services for example, entrepreneurship training or skills acquisitions workshops, then those are the opportunities you should be selling, and not just the opportunity to join your network.  
 
-This is so important because network marketers still feel they need to prospect all the time, and recruit more people, to stand a chance of achieving any income targets.  
+This is so important because network marketers still feel they need to prospect all the time, and recruit thousands of people, to stand a chance of achieving any income targets.  
 
->##_Veins is more than a ticket to riches; it represents freedom_  
+>##_Veins is more than a ticket to riches; it's the freedom to do only the things you absolutely need to_  
 
 The problem with this manual networking model is that network marketers are always left little time and energy to do the actual sales that could completely sky-rocket their individual income without depending on new recruits.  
 
