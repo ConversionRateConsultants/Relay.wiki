@@ -10,7 +10,7 @@ So...
 
 Veins is a sponsorship aid platform designed to help network marketers.  
 
-It is not a network marketing company like H2i, G-Circle and the lot.  
+It is not a network marketing company like H2i, G-Circle and the others.  
 
 What Veins does is sponsor you into any network of your choice to save you money and time.  
 
@@ -18,9 +18,9 @@ What Veins does is sponsor you into any network of your choice to save you money
 
 Basically, that means...  
 
-* You _don't have to_ come up with the registration fee if you don't want to, and  
+* You _never have to_ come up with the registration fee if you don't want to, and  
 
-* You _don't have to_ bother bringing people into your network if you don't want to.  
+* You _never have to_ bother bringing people into your network if you don't want to.  
 
 Veins takes care of both so you can enjoy the benefits of network marketing from Day 1.  
 
@@ -53,11 +53,11 @@ Veins strictly focuses on **_Networking_** you with other people so that you can
 In the same vein,  
 * If your network provides services for example, entrepreneurship training or skills acquisitions workshops, then those are the opportunities you should be selling, and not just the opportunity to join your network.  
 
-This is so important because network marketers still feel they need to prospect all the time, and recruit thousands of people, to stand a chance of achieving any income targets.  
-
->##_Veins is more than a ticket to riches; it's the freedom to do only the things you absolutely need to_  
+This is so important because network marketers still feel they need to prospect all the time, and recruit thousands of people, to stand any chance of achieving their income targets.  
 
 The problem with this manual networking model is that network marketers are always left little time and energy to do the actual sales that could completely sky-rocket their individual income without depending on new recruits.  
+
+>##_Veins is more than a ticket to riches; it's the freedom to do only those things you absolutely need to_  
 
 But...  
 
@@ -69,7 +69,7 @@ If you're not sure what a network marketing company is selling, then find out.
 
 If you believe not many people would want to keep buying and using their products or services, then they won't last long. So, don't join the network. Such networks are also classified as illegal pyramids or ponzi schemes.  
 
-> ### To be able to continue paying out the promised compensations, 70 percent or more of the revenue growth of a network marketing company is driven by marketable products and services, and not by the funds collected from new people joining the network. This is what makes a network marketing operation legitimate.  
+> ## To be able to continue paying out compensations, 70 percent or more of the network marketing company's revenue growth must be driven by marketable products and services, and not by the funds collected from new people joining the network. This is what makes a network marketing operation legitimate.  
 
 The true nature of most ponzi schemes is cloaked under some pretentious product or service offer but, as always, the false growth stops, and a greater number of the people - more that 87 percent of the network - lose out entirely.  
 
