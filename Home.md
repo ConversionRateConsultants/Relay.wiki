@@ -1,6 +1,6 @@
 # Welcome to Veins!  
 
-You’re just at the right place at the right time.  
+You’re right where you should be at this moment.  
 
 We'll quickly get down to business.
 
