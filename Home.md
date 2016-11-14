@@ -1,22 +1,35 @@
 # Welcome to Veins!  
 
-If you’re here because of the note we shared with your group, then you just made an important decision!
+You’re in the right place at the right time.  
 
-If you didn't see the note, the just know you’re in the right place at the right time.  
+We'll quickly get down to business.
 
 So...
 
 ## What’s Veins?
 
-It's a sponsorship platform that spares you the hassles of trying to recruit people into your referral network.  
-If you’re a network marketer, you know what this means in income terms.  
+Veins is a sponsorship platform for network marketing.  
 
-If you don't know, it means...
+###What does that mean?  
 
-- You don’t need to spend your time, energy and resources trying to get more people to join your network. 
-- You get a powerful tool that handles everything for you automatically... while you enjoy your life.
-- You rise to the top of your network much quicker and effortlessly...without having to follow up your downlinks.
-- You qualify for compensations from every level in your network... without trying.  
+Basically, it means that when you use Veins, you don't have to try to recruit people into your network by yourself.  
+  
+If you understand this basic idea, then you know how important it is in network marketing.  
+
+If you don't know, it simply means...
+
+- You don’t need to waste your time, energy and resources trying to get more people into your network. 
+- You enjoy your free time doing other useful things while more people to fall behind you of their own free will.
+- You rise to the top of your network much quicker and effortlessly...without trying.  
+- You earn as much as the compensation plan promises at every level in your network...without working for it.  
+
+If all these benefits make network marketing sound like a lazy person's ticket to riches, then you've completely missed the idea.  
+
+Veins is not a ticket to riches; rather a ticket to freedom.  
+
+It's what you do with the money you earn from your network that determines whether you get rich or not - network marketing WILL NOT MAKE YOU RICH !!  
+
+Below is a screenshot of the basic concept behind our platform: 
 
 ![https://www.google.com.ng/search?q=github+projects+features&biw=1366&bih=600&site=webhp&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiDrNyD4aTQAhVlDsAKHSh1CgQQ_AUIBigB#q=github%20projects%20features&tbm=isch&tbs=rimg%3ACe20oqtpe93rIjjOHDi0N0fp0XvMrndr6ldZIf9wy1JCBHZ33xqukbr7jgPnSXC-swDUclsb0sX0EqF6YCYcXi4slioSCc4cOLQ3R-nREUX7XxY0vwvnKhIJe8yud2vqV1kRI-QAatcIGBgqEgkh_13DLUkIEdhEEp0AaceRL0yoSCXffGq6RuvuOEZvDp9agyw4dKhIJA-dJcL6zANQR_1b4tn1dWqdEqEglyWxvSxfQSoRGBRLQmHfXbkyoSCXpgJhxeLiyWEYGH1ay8yXSS&imgrc=p8GtFwAFDkoFmM%3A](https://camo.githubusercontent.com/add1278c56a9764a57f83b44daf8013dcba53dbc/68747470733a2f2f643165393736776f6637716370352e636c6f756466726f6e742e6e65742f76312f696d616765732f6d61726b6574696e672f666561747572652d2d646e642d61737369676e2d2d736d616c6c2e676966)
 
