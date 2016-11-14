@@ -28,7 +28,7 @@ In simple terms, Veins helps you...
 - Enjoy your free time doing other useful things.  
 - grow your downline with more people who fall in line behind you... of their own free will.
 - Move to the top of your network much quicker and effortlessly...without trying to recruit the whole world.  
-- earn income...without doing any of the stressful work.  
+- earn income...without doing any of the hard work.  
 
 If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point.  
 
@@ -52,19 +52,19 @@ In the same vein, if your network provides services for example, entrepreneurshi
 
 This is very important because before we came up with our platform, network marketers have had to be involved in recruiting full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
 
-> #_Veins is more than a ticket to riches; it gives you freedom_  
+> ##_Veins is more than a ticket to riches; it gives you freedom_  
 
 So...  
 
-**Tip**: If you're not sure what a network marketing company is selling, find out.  
+**Tip**: If you're not sure what a network marketing company is selling, then find out.  
 
 And if what they're selling doesn't seem like something people would want to keep buying and using, then don't join the network.  
 
 Such networks are known as pyramid schemes or ponzi schemes because 70 percent or more of their growth isn't driven by marketable products and services but on donations or registration fees collected from new people joining the network.  
 
-What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later will - more that 87 percent of the network - will not be able to make any returns on the registration fees they paid to join.  
+What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later - more that 87 percent of the network - will not earn any income.  
 
-Fortunately for our platform's users, we've already done something to help you avoid such a mistake --- your choice of networks on our platform is limited only to network marketing companies we have found to have met the international legal requirements for operating a multilevel marketing network.  
+Fortunately for our platform's users, we've done something to help you avoid such a mistake --- your choice of networks on our platform is limited only to network marketing companies we have found to have met the international legal requirements for operating a multilevel marketing network.  
 
 That noted...
 
@@ -75,19 +75,19 @@ Here's a screenshot of what our platform looks like with our users:
 
 ## The Most brilliant Sponsorship Concept  
 
-Veins is so amazing because it allows you sign up without committing to the registration process of any network.  
+Our sponsorship concept is really amazing because it eliminates 100% of the workload for network marketers.  
 
-1. In the Signed up mode, you're able to assess the popularity of the network you're considering to join.  
+* Veins allows you to sign up without committing to the registration process of any network.  
 
-In fact, you can compare multiple networks and then join the one that has more people constantly flooding into it.  
+* In Sign Up mode, you're able to assess the popularity of the network you're considering to join.  
 
-2. When you've made up your mind to join a particular network, your sponsor (the person who signed up before you did), will go ahead to pay your registration fee to get you registered into the network you've chosen.  
+* You could also compare multiple networks and then join the one that has more people constantly flooding into it.  
 
-3. If, on the other hand, you decide not to register with any network, you simply message us and we'll sign you out.  
+* When you've made up your mind to join a particular network, your sponsor (the person who signed up before you did), will go ahead to pay your registration fee to get you registered into the network you've chosen.  
 
-That's all there is to using Veins.
+* If, on the other hand, you decide not to register with any network, you simply message us and we'll sign you out.  
 
-This concept eliminates 100% of the workload for network marketers.  
+That's all there is to using Veins.  
 
 Learn more about [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/)  
 
