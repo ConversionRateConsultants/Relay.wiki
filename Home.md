@@ -27,30 +27,31 @@ In simple terms, Veins helps you...
 - Avoid wasting other people's time trying to drag them into your network. 
 - Enjoy your free time doing other useful things.  
 - Grow your downline with more people who fall in line behind you... of their own free will.
-- Move to the top of your network much quicker and effortlessly...without trying to recruit the whole world.  
-- Earn income...without doing any of the hard work.  
+- Move to the top of your network much quicker and effortlessly...without trying to recruit.  
+- Earn income...without putting up the registration fee or initial donation.  
 
-If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point because it's what you do with the money you earn from your network that determines whether you get rich or not.  
+If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point because what determines whether or not you get rich are the things you do with the money you earn from your network.  
 
 Network marketing WILL NOT MAKE YOU RICH !!  
 
-On the other hand, Veins is so much more than a ticket to riches; It gives you freedom.  
+On the other hand, Veins takes 100% of the networking workload off you; It gives you freedom.  
 
 ###How?  
 
 Veins takes care of the **_Networking_** to enable you focus on the _**Marketing & Sales**_, which is where 70 percent of every legitimate network's revenue should be generated from to be able to continue paying its networkers.  
 
-That's how Veins eliminates 100percent of the prospecting/recruiting workload for network marketers.
-
 So...  
 
 ###What's your No. 1 job as a network marketer?
 
-Simple. If your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
+Sell. Sell. Sell.  
 
-In the same vein, if your network provides services for example, entrepreneurship training or skills acquisitions workshops, then you should be selling the opportunity to acquire entrepreneurship and business skills, and not just the opportunity to join your network.  
+* If your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
 
-This is very important because before we came up with our platform, network marketers have had to be involved in recruiting full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
+In the same vein,  
+* if your network provides services for example, entrepreneurship training or skills acquisitions workshops, then you should be selling the opportunity to acquire entrepreneurship and business skills, and not just the opportunity to join your network.  
+
+This is so important because before we came up with our platform, network marketers have had to be involved in prospecting and recruiting activities full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
 
 > ##_Veins is more than a ticket to riches; it gives you freedom_  
 
