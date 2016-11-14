@@ -38,7 +38,7 @@ If all of this makes networking sound like a lazy man's ticket to riches, then y
 
 What really determines whether you get rich will be the things you do with the money you earn from your network. Network marketing WILL NOT MAKE YOU RICH !!  
 
-On the other hand, Veins takes 100% of the networking workload off you -- _giving you freedom_.  
+On the other hand, Veins takes the huge networking workload off you -- _giving you 100% freedom_.  
 
 ###How?  
 
@@ -55,23 +55,23 @@ _Sell._
 In the same vein,  
 * If your network provides services for example, entrepreneurship training or skills acquisitions workshops, then those are the opportunities you should be selling, and not just the opportunity to join your network.  
 
-This is so important because network marketers still believe they have had to prospect and recruit, all the time, to stand a chance of earning any income at all.  
+This is so important because network marketers still feel they need to prospect all the time, and recruit more people, to stand a chance of achieving any income targets.  
 
 >##_Veins is more than a ticket to riches; it represents freedom_  
 
-The problem with this manual networking model is that network marketers are always left little time and energy to do the actual sales that can generates huge revenues for their network marketing companies and totally sky-rocket their individual income without depending on new entrants.  
+The problem with this manual networking model is that network marketers are always left little time and energy to do the actual sales that could completely sky-rocket their individual income without depending on new recruits.  
 
 But...  
 
-**I'm not really sure what it is they sell.**  
+**_I'm not really sure what it is they sell._**  
 
 If you're not sure what a network marketing company is selling, then find out.  
 
-**What if the quality or prices of their products/services are not that competitive?**  
+**_What if the quality or prices of their products/services are not that competitive?_**  
 
-If you believe not many people would want to keep buying and using their products or services, then don't join the network. Such networks are also classified as illegal pyramids or ponzi schemes.  
+If you believe not many people would want to keep buying and using their products or services, then they won't last long. So, don't join the network. Such networks are also classified as illegal pyramids or ponzi schemes.  
 
-> ### 70 percent or more of the growth of a legitimate network marketing company is driven by marketable products and services, and not by the funds collected from new people joining the network.  
+> ### To be able to continue paying out the promised compensations, 70 percent or more of the revenue growth of a network marketing company is driven by marketable products and services, and not by the funds collected from new people joining the network. This is what makes a network marketing operation legitimate.  
 
 The true nature of most ponzi schemes is cloaked under some pretentious product or service offer but, as always, the false growth stops, and a greater number of the people - more that 87 percent of the network - lose out entirely.  
 
@@ -88,9 +88,11 @@ Here's a screenshot of what our platform looks like with our users:
 
 ## The Most brilliant Sponsorship Concept...at your fingertips  
 
-The Veins platform is absolutely amazing in the way it has helped most people handle their issues with network marketing, the most important being that they're convinced that they will get back, at least, the money they put in.  
+The Veins platform is absolutely amazing in the way it has helped most people handle their issues with network marketing, the most important being that people are totally convinced they will earn more than they put in.  
 
 **How did a mere platform like Veins accomplish such a feat?**  
+
+How did we manage to help people take all the scepticism and guess work out of network marketing?
 
 Here's how:
 
