@@ -32,35 +32,43 @@ In simple terms, Veins helps you...
 
 If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point.  
 
-Veins is more than a ticket to riches; it gives you freedom.  
-
-Veins takes care of the **_Networking_** to enable you focus on the _**Marketing & Sales**_, which is where 70 percent of every legitimate network's revenue should be generated from.  
-
-So, if your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
-
-In the same vein, if your network provides services for example, entrepreneurship training or skills acquisitions workshops, then you should be selling the opportunity to acquire entrepreneurship and business skills, and not just the opportunity to join your network.
-
-This is very important because before we came up with our platform, network marketers have had to be involved in recruiting full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
-
-> _# Veins is more than a ticket to riches; it gives you freedom._  
-
-So...  
-
-**Tip**: If you're not sure what a network marketing company is selling, find out. And if what they're selling doesn't seem like something people would want to keep buying and using, then don't join the network.  
-
-Such networks are known as pyramid schemes or ponzi schemes because 70 percent or more of their growth isn't based on marketable products and services but on donations or registration fees collected from new people joining the network.  
-
-What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later will - more that 87 percent of the network - will not be able to make any returns on the registration fees they paid to join.  
-
-Fortunately for our platform's users, we've already done something to help you avoid such a mistake; your choice of networks on our platform is limited only to network marketing companies we have found to have met the international legal requirements for operating a multilevel marketing network.  
-
-Furthermore, it's what you do with the money you earn from your network that determines whether you get rich or not.  
+It's what you do with the money you earn from your network that determines whether you get rich or not.  
 
 Network marketing WILL NOT MAKE YOU RICH !!  
 
+That makes Veins so much more than a ticket to riches; In reality, Veins gives you freedom.  
+
+###How?  
+
+Veins takes care of the **_Networking_** to enable you focus on the _**Marketing & Sales**_, which is where 70 percent of every legitimate network's revenue should be generated from to be able to continue paying its networkers.  
+
+So...  
+
+###What's your No. 1 job as a network marketer?
+
+Simple. If your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
+
+In the same vein, if your network provides services for example, entrepreneurship training or skills acquisitions workshops, then you should be selling the opportunity to acquire entrepreneurship and business skills, and not just the opportunity to join your network.  
+
+This is very important because before we came up with our platform, network marketers have had to be involved in recruiting full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
+
+> #_Veins is more than a ticket to riches; it gives you freedom_  
+
+So...  
+
+**Tip**: If you're not sure what a network marketing company is selling, find out.  
+
+And if what they're selling doesn't seem like something people would want to keep buying and using, then don't join the network.  
+
+Such networks are known as pyramid schemes or ponzi schemes because 70 percent or more of their growth isn't driven by marketable products and services but on donations or registration fees collected from new people joining the network.  
+
+What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later will - more that 87 percent of the network - will not be able to make any returns on the registration fees they paid to join.  
+
+Fortunately for our platform's users, we've already done something to help you avoid such a mistake --- your choice of networks on our platform is limited only to network marketing companies we have found to have met the international legal requirements for operating a multilevel marketing network.  
+
 That noted...
 
-Here is a screenshot of what our platform looks like with users: 
+Here's a screenshot of what our platform looks like with our users: 
 
 ![https://www.google.com.ng/search?q=github+projects+features&biw=1366&bih=600&site=webhp&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiDrNyD4aTQAhVlDsAKHSh1CgQQ_AUIBigB#q=github%20projects%20features&tbm=isch&tbs=rimg%3ACe20oqtpe93rIjjOHDi0N0fp0XvMrndr6ldZIf9wy1JCBHZ33xqukbr7jgPnSXC-swDUclsb0sX0EqF6YCYcXi4slioSCc4cOLQ3R-nREUX7XxY0vwvnKhIJe8yud2vqV1kRI-QAatcIGBgqEgkh_13DLUkIEdhEEp0AaceRL0yoSCXffGq6RuvuOEZvDp9agyw4dKhIJA-dJcL6zANQR_1b4tn1dWqdEqEglyWxvSxfQSoRGBRLQmHfXbkyoSCXpgJhxeLiyWEYGH1ay8yXSS&imgrc=p8GtFwAFDkoFmM%3A](https://camo.githubusercontent.com/add1278c56a9764a57f83b44daf8013dcba53dbc/68747470733a2f2f643165393736776f6637716370352e636c6f756466726f6e742e6e65742f76312f696d616765732f6d61726b6574696e672f666561747572652d2d646e642d61737369676e2d2d736d616c6c2e676966)  
 
