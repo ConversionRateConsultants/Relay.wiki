@@ -28,11 +28,27 @@ In simpler terms, here's what it means...
 - You move to the top of your network much quicker and effortlessly...without trying.  
 - You earn income...without working for it.  
 
-If all these benefits make networking sound like a lazy man's ticket to riches, then you've completely missed it.  
+If all these benefits make networking sound like a lazy man's ticket to riches, then you've completely missed the point.  
 
-Veins is more than a ticket to riches; it gives you the freedom to engage in other pursuits.  
+Veins is more than a ticket to riches; it gives you freedom.  
 
-This is very important because before we came up with the platform, network marketers had to be involved in network marketing full time to be able to earn any income at all.
+Veins takes care of the Networking aspect to enable you focus on the marketing & sales aspect, which is where 70percent of every legitimate networking revenue should be derived from.  
+
+So, if your network marketing company sells, for example, food supplements, then that's what you're there to do for them, and not to recruit more people into the network.  
+
+In the same vein, if your network provides services, for example, entrepreneurship training or workshops, then that's what you should be selling - the opportunity to acquire entrepreneurship skills - and not selling membership into your network.
+
+This is very important because before we came up with the platform, network marketers had to be involved in recruiting full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
+
+So...  
+
+Tip: If you're not sure what a network marketing company is selling, find out. And if what they're selling doesn't seem like something people would want to keep buying and using, then don't join the network marketing company.  
+
+Those are the type people call pyramid schemes or ponzi schemes because 70 percent or more of their growth isn't based on marketable products and services but on donations from new people joining the network.  
+
+What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later on will not be able to make any returns on the registration fees they paid to join.  
+
+We've already done something to help you avoid making such a mistake; by listing only network marketing companies we have found to have met the legal requirements for operating as a legitimate network marketing company. 
 
 Furthermore, it's what you do with the money you earn from your network that determines whether you get rich or not.  
 
