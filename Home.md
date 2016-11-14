@@ -1,19 +1,5 @@
 # Welcome to Veins!  
 
-To enjoy networking, you need to be able to earn residual income without chasing people around.  
-
-When you start confronting people one-on-one, it sort of makes you look like a street salesperson...  
-...Family will give verbal consent even when they have no intention of joining your network.
-...Friends will stop picking your calls, and even start avoiding you...  
-
-Network marketers really need to know how people look at them from the outside. That's all because network marketing has never been viewed as a legitimate business model.  
-It is frowned upon by most as a get-rich-quick scheme, owing to the high-pressure selling tactics employed by members to 'rope' more people in, and too-good-to-be-true promises made by the networking companies.  
-
-But...  
-What if network marketers never again have to confront anyone? What would happen if people had no reason for anyone to convince them to join a network?  
-This has been every network marketer's fantasy for a long time, except that now, it's not – it’s real.  
-Veins is helping network marketers to live that fantasy.  
-
 If you’re here because of the note we shared with your group, then you just made an important decision!
 
 If you didn't see the note, the just know you’re in the right place at the right time.  
@@ -22,7 +8,7 @@ So...
 
 ## What’s Veins?
 
-It's a simple tool that spares you the hassles of trying to recruit people into your referral network.  
+It's a sponsorship platform that spares you the hassles of trying to recruit people into your referral network.  
 If you’re a network marketer, you know what this means in income terms.  
 
 If you don't know, it means...
