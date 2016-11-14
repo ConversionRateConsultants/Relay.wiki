@@ -8,7 +8,7 @@ So...
 
 ## What’s Veins?
 
-Veins is a network marketing sponsorship aid platform. It is not a network.  
+Veins is a sponsorship aid platform for network marketers. It is not a network.  
 
 It helps you join any network of you choice using unconventional sponsorship methods that save you money and time.  
 
@@ -16,20 +16,24 @@ It helps you join any network of you choice using unconventional sponsorship met
 
 Basically, it means you don't have to try to recruit people into your network by yourself.  
   
-Understand this basic idea enable you to enjoy the benefits of using our sponsorship platform.  
+Understand this basic idea will enable you to enjoy the benefits of networking without the stress work.  
 
-If you don't understand all of this...not to worry. Using Veins simply means...
+If you don't understand any of this...not to worry. We'll break it down further.  
 
-- You don’t need to waste your time, energy and resources trying to get more people into your network. 
+Here it is. When you use veins, it simply means...
+
+- You don’t need to waste other people's time trying to get more people into your network. 
 - You enjoy your free time doing other useful things while more people to fall behind you of their own free will.
 - You rise to the top of your network much quicker and effortlessly...without trying.  
-- You earn as much as the compensation plan promises at every level in your network...without working for it.  
+- You earn income from every level in your network...without working for it.  
 
 If all these benefits make networking sound like a lazy man's ticket to riches, then you've completely missed it.  
 
-Veins is not a ticket to riches; rather it's a ticket to freedom.  
+Veins is not a ticket to riches; rather it gives you the freedom to engage in other pursuits.  
 
-It's what you do with the money you earn from your network that determines whether you get rich or not.  
+This is very important because before we came up with the platform, you had to do network marketing full time if you wished to earn any income at all from it.
+
+Furthermore, it's what you do with the money you earn from your network that determines whether you get rich or not.  
 
 Network marketing WILL NOT MAKE YOU RICH !!  
 
