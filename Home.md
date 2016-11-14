@@ -36,14 +36,18 @@ Below is a screenshot of the basic concept behind our platform:
 
 ## The Most brilliant Sponsorship Concept  
 
-Veins is so comfortable-to-use and effective because it allows you  
+Veins is so comfortable-to-use because it allows you sign up without committing to the registration process of any network.  
 
-1. To sign up and assess any network without having to register with any network until you're ready.  
+In the Signed up mode, you're able to assess the popularity of the network you're considering to join.  
 
-2. To sign up for multiple networks and compare the levels of interest people have in each network by monitoring the number of people signing up after you on each of those networks, so you can decide which one(s) to go ahead and register with.  
+In fact, you can sign up to assess multiple networks and then decide on the one you'll like to join when you're ready.  
 
-3. To decide to not register in any network, and sign out.  
+When you've made up your mind to join a particular network, your sponsor (the person who signed up before you did), will go ahead to pay your registration fee to get you registered into the network you've chosen.  
 
-The Veins concept eliminates 100% of the workload for network marketers.  
+If, on the other hand, you decide not to register with any network, you simply message us and we'll sign you out.  
+
+That's all there is to using Veins.
+
+This concept eliminates 100% of the workload for network marketers.  
 
 See [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/) before signing up or [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start preparing to join a network!
