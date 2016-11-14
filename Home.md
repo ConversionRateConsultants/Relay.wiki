@@ -26,21 +26,21 @@ In simple terms, Veins helps you...
 
 - Avoid wasting other people's time trying to drag them into your network. 
 - Enjoy your free time doing other useful things.  
-- grow your downline with more people who fall in line behind you... of their own free will.
+- Grow your downline with more people who fall in line behind you... of their own free will.
 - Move to the top of your network much quicker and effortlessly...without trying to recruit the whole world.  
-- earn income...without doing any of the hard work.  
+- Earn income...without doing any of the hard work.  
 
-If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point.  
-
-It's what you do with the money you earn from your network that determines whether you get rich or not.  
+If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point because it's what you do with the money you earn from your network that determines whether you get rich or not.  
 
 Network marketing WILL NOT MAKE YOU RICH !!  
 
-That makes Veins so much more than a ticket to riches; In reality, Veins gives you freedom.  
+On the other hand, Veins is so much more than a ticket to riches; It gives you freedom.  
 
 ###How?  
 
 Veins takes care of the **_Networking_** to enable you focus on the _**Marketing & Sales**_, which is where 70 percent of every legitimate network's revenue should be generated from to be able to continue paying its networkers.  
+
+That's how Veins eliminates 100percent of the prospecting/recruiting workload for network marketers.
 
 So...  
 
@@ -62,9 +62,9 @@ And if what they're selling doesn't seem like something people would want to kee
 
 Such networks are known as pyramid schemes or ponzi schemes because 70 percent or more of their growth isn't driven by marketable products and services but on donations or registration fees collected from new people joining the network.  
 
-What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later - more that 87 percent of the network - will not earn any income.  
+What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later - more that 87 percent of the network - will lose their registration fees.  
 
-Fortunately for our platform's users, we've done something to help you avoid such a mistake --- your choice of networks on our platform is limited only to network marketing companies we have found to have met the international legal requirements for operating a multilevel marketing network.  
+Fortunately for our platform's users, we've done something to help you avoid such a mistake --- we have limited your choice of networks to only network marketing companies we have found to have met the international legal requirements for operating a multilevel marketing network.  
 
 That noted...
 
@@ -75,7 +75,7 @@ Here's a screenshot of what our platform looks like with our users:
 
 ## The Most brilliant Sponsorship Concept  
 
-Our sponsorship concept is really amazing because it eliminates 100% of the workload for network marketers.  
+Our sponsorship concept is really amazing because of the way it takes care of people who have trust issues.    
 
 * Veins allows you to sign up without committing to the registration process of any network.  
 
