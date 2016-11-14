@@ -8,26 +8,32 @@ So...
 
 ## What’s Veins?
 
-Veins is a sponsorship platform for network marketing.  
+Veins is a network marketing sponsorship aid platform. It is not a network.  
 
-###What does that mean?  
+It helps you join any network of you choice using unconventional sponsorship methods that save you money and time.  
 
-Basically, it means that when you use Veins, you don't have to try to recruit people into your network by yourself.  
+###How does that help?  
+
+Basically, it means you don't have to try to recruit people into your network by yourself.  
   
-If you understand this basic idea, then you know how important it is in network marketing.  
+Understand this basic idea enable you to enjoy the benefits of using our sponsorship platform.  
 
-If you don't know, it simply means...
+If you don't understand all of this...not to worry. Using Veins simply means...
 
 - You don’t need to waste your time, energy and resources trying to get more people into your network. 
 - You enjoy your free time doing other useful things while more people to fall behind you of their own free will.
 - You rise to the top of your network much quicker and effortlessly...without trying.  
 - You earn as much as the compensation plan promises at every level in your network...without working for it.  
 
-If all these benefits make network marketing sound like a lazy person's ticket to riches, then you've completely missed the idea.  
+If all these benefits make networking sound like a lazy man's ticket to riches, then you've completely missed it.  
 
-Veins is not a ticket to riches; rather a ticket to freedom.  
+Veins is not a ticket to riches; rather it's a ticket to freedom.  
 
-It's what you do with the money you earn from your network that determines whether you get rich or not - network marketing WILL NOT MAKE YOU RICH !!  
+It's what you do with the money you earn from your network that determines whether you get rich or not.  
+
+Network marketing WILL NOT MAKE YOU RICH !!  
+
+That noted...
 
 Below is a screenshot of the basic concept behind our platform: 
 
@@ -36,18 +42,20 @@ Below is a screenshot of the basic concept behind our platform:
 
 ## The Most brilliant Sponsorship Concept  
 
-Veins is so comfortable-to-use because it allows you sign up without committing to the registration process of any network.  
+Veins is so amazing to use because it allows you sign up without committing to the registration process of any network.  
 
-In the Signed up mode, you're able to assess the popularity of the network you're considering to join.  
+1. In the Signed up mode, you're able to assess the popularity of the network you're considering to join.  
 
 In fact, you can sign up to assess multiple networks and then decide on the one you'll like to join when you're ready.  
 
-When you've made up your mind to join a particular network, your sponsor (the person who signed up before you did), will go ahead to pay your registration fee to get you registered into the network you've chosen.  
+2. When you've made up your mind to join a particular network, your sponsor (the person who signed up before you did), will go ahead to pay your registration fee to get you registered into the network you've chosen.  
 
-If, on the other hand, you decide not to register with any network, you simply message us and we'll sign you out.  
+3. If, on the other hand, you decide not to register with any network, you simply message us and we'll sign you out.  
 
 That's all there is to using Veins.
 
 This concept eliminates 100% of the workload for network marketers.  
 
-See [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/) before signing up or [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start preparing to join a network!
+Learn more about [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/)  
+
+[Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now, and start comparing as many networks you are considering!
