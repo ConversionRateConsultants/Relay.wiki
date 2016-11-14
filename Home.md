@@ -69,7 +69,7 @@ If you're not sure what a network marketing company is selling, then find out.
 
 If you believe not many people would want to keep buying and using their products or services, then they won't last long. So, don't join the network. Such networks are also classified as illegal pyramids or ponzi schemes.  
 
-> ## To be able to continue paying out compensations, 70 percent or more of the network marketing company's revenue growth must be driven by marketable products and services, and not by the funds collected from new people joining the network. This is what makes a network marketing operation legitimate.  
+> ##_To be able to continue paying out compensations, 70 percent or more of the network marketing company's revenue growth must be driven by marketable products and services, and not by the funds collected from new people joining the network. This is what makes a network marketing operation legitimate._  
 
 The true nature of most ponzi schemes is cloaked under some pretentious product or service offer but, as always, the false growth stops, and a greater number of the people - more that 87 percent of the network - lose out entirely.  
 
