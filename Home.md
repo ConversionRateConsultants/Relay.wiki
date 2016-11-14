@@ -14,45 +14,45 @@ It helps you join any network of your choice using sponsorship methods that save
 
 ###What does that mean?  
 
-Basically, this means you don't have to come up with the registration fee if you don't want to.  
+Basically, that means you don't have to come up with the registration fee if you don't want to.  
 
-It means you don't have to try to recruit people into your network by yourself if you don't want to.  
+It also means you don't have to bother bringing people into your network by yourself if you don't want to.  
 
 ###How does this help?
   
 The basic idea is to help you enjoy the benefits of network marketing without the stress work.  
 
-In simple terms, here's how it helps...
+In simple terms, Veins helps you...
 
-- You don’t waste other people's time trying to get them into your network. 
-- You enjoy your free time doing other useful things.  
-- More people to fall in line behind you... of their own free will.
-- You move to the top of your network much quicker and effortlessly...without trying.  
-- You earn income...without working for it.  
+- Avoid wasting other people's time trying to drag them into your network. 
+- Enjoy your free time doing other useful things.  
+- grow your downline with more people who fall in line behind you... of their own free will.
+- Move to the top of your network much quicker and effortlessly...without trying to recruit the whole world.  
+- earn income...without doing any of the stressful work.  
 
 If all these benefits make networking sound like a lazy man's ticket to riches, then you've missed the point.  
 
 Veins is more than a ticket to riches; it gives you freedom.  
 
-Veins takes care of the **_Networking_** aspect to enable you focus on the _**__Marketing & Sales__**_ aspect, which is where 70 percent of every legitimate network's revenue should be generated from.  
+Veins takes care of the **_Networking_** to enable you focus on the _**Marketing & Sales**_, which is where 70 percent of every legitimate network's revenue should be generated from.  
 
-So, if your network marketing company sells products, for example, food supplements, then that's what you're there to do for them, and not just to recruit more people into the network.  
+So, if your network marketing company sells products for example, food supplements, then that's what you're there to help them sell, and not just to recruit more people into the network.  
 
-In the same vein, if your network provides services, for example, entrepreneurship training or workshops, then you should be selling the opportunity to acquire entrepreneurship skills, and not just the opportunity to join your network.
+In the same vein, if your network provides services for example, entrepreneurship training or skills acquisitions workshops, then you should be selling the opportunity to acquire entrepreneurship and business skills, and not just the opportunity to join your network.
 
-This is very important because before we came up with our platform, network marketers had to be involved in recruiting full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
+This is very important because before we came up with our platform, network marketers have had to be involved in recruiting full time to be able to earn any income at all, leaving them little time and energy to do the actual thing that generates revenue for their network marketing companies and for them.  
 
-> Veins is more than a ticket to riches; it gives you freedom.  
+> _# Veins is more than a ticket to riches; it gives you freedom._  
 
 So...  
 
-**Tip**: If you're not sure what a network marketing company is selling, find out. And if what they're selling doesn't seem like something people would want to keep buying and using, then don't join the network marketing company.  
+**Tip**: If you're not sure what a network marketing company is selling, find out. And if what they're selling doesn't seem like something people would want to keep buying and using, then don't join the network.  
 
-Those are the type people call pyramid schemes or ponzi schemes because 70 percent or more of their growth isn't based on marketable products and services but on donations from new people joining the network.  
+Such networks are known as pyramid schemes or ponzi schemes because 70 percent or more of their growth isn't based on marketable products and services but on donations or registration fees collected from new people joining the network.  
 
-What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later on will not be able to make any returns on the registration fees they paid to join.  
+What this means is that sooner or later the growth will stop, and a greater number of the people who joined the network later will - more that 87 percent of the network - will not be able to make any returns on the registration fees they paid to join.  
 
-Fortunately for our platform's users, We've already done something to help you avoid making such a mistake; by listing only network marketing companies we have found to have met the legal requirements for operating as a legitimate network marketing company. 
+Fortunately for our platform's users, we've already done something to help you avoid such a mistake; your choice of networks on our platform is limited only to network marketing companies we have found to have met the international legal requirements for operating a multilevel marketing network.  
 
 Furthermore, it's what you do with the money you earn from your network that determines whether you get rich or not.  
 
