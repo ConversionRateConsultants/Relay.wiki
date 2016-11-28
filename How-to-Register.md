@@ -22,17 +22,15 @@ Note: Sign up is free. You don’t pay anything to use the platform.
 
 > Sign Up is not Registration: When you Sign Up on Vein, you're not required to register with any network(s). That means you're free to sign out any time you want, without registering with any network.                                                                                                     The person who signed up next after you is your follower and can be seen directly under you in your vein branch.  
 
-##The Registration process ,  
+##The Registration process,  
 
-1. Go to Projects  
+1. Then select the network you wish to register with (assuming you're singed up on multiple networks).  
 
-2. Then select the network you wish to register with (assuming you're singed up on multiple networks).  
-
-3. Then pay in the registration fee required by the network into the our bank account.  
+2. Then pay in the registration fee required by the network into the our bank account.  
 
 > You can make the payment via cash deposit or wireless bank transfer.  
 
-4. We will complete your registration and send you your login details.
+3. We will complete your registration and send you your login details.
 
 That’s it.
 
