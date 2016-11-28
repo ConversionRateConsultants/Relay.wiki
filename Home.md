@@ -73,4 +73,4 @@ That's all there is to using Veins to join the networks you can use to build you
 
 [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now.  
 
-Learn more about [How It Works](https://github.com/ConversionRateConsultants/Veins/wiki/How-It-Works/)  
+Learn more about [How Sign Up mode works](https://github.com/ConversionRateConsultants/Veins/wiki/How-to-enter-sign-up-mode/)  
