@@ -5,17 +5,7 @@
 > When you sign up, you secure your position on the network you selected in the sign up form. 
 So, there’s no need to worry about someone behind you getting registered before you.  
 
-You’ll be given a Vein number on completing your sign up.
-
-## Getting Registered  
-
-1. Once you've selected a network to register with, simply follow the registration instructions provided by that network.  
-
-Once you're registered, your network will send your login details – username and password – to you.  
-
-After we have confirmed your registration, your status on veins will be upgraded with the addition of your name to your Vein Number to indicate that you have registered with a network.  
-
-After that, you can sit back and monitor the number of people that register under you.  
+You’ll be given a Vein number on completing your sign up. 
 
 It's that simple.  
 
@@ -27,4 +17,4 @@ You can [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6
 
 Note: Sign up is free. You don’t pay anything to use the platform. 
 
-> Sign Up is not Registration: When you Sign Up on Vein, you're not required to register with any network(s). That means you're free to sign out any time you want, without registering with any network.
+Note: Sign Up is not Registration: When you Sign Up on Vein, you're not required to register with any network(s). That means you're free to sign out any time you want, without registering with any network.
