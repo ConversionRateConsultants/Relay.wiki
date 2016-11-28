@@ -16,9 +16,7 @@ Basically, that means...
 
 * You _never have to_ register with any network if you don't want to, and  
 
-* People fall in line behind you... of their own free will.
-
-Veins takes care of both so you can enjoy the benefits of network marketing from Day 1.  
+* People fall in line behind you... of their own free will.  
 
 ###How does this help?
 
@@ -45,10 +43,6 @@ This is so important because prospecting activities leaves network marketers lef
 **_What if the quality or prices of their products/services are not that competitive?_**  
 
 If you're convinced that not many people will want to keep buying and using the network's products or services, then don't join the network. Non-competitive products/services is a sign that the network could be an illegal pyramid (ponzi) scheme, meaning it won't last long.  
-
-In most pyramid schemes, the true nature of the scheme is cloaked under some pretentious product or service offer but, as always, the false growth stops, and collapses on itself, with a greater number of the people - more that 87 percent of the network - losing their money. 
-
-> ###_To be able to continue paying out compensations, 70 percent or more of your network marketing company's revenue growth must be driven by sales of their product/service offers, and not by entry fees. This is what makes a network marketing operation legitimate._   
 
 **Fortunately for our platform's users...**  
 
