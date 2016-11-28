@@ -1,32 +1,41 @@
 ## How to Register the Person Following You
 
-The person who signed up next after you is your follower and can be seen directly under you in your vein branch.  
+## Getting Registered  
 
-To register your follower,  
+1. Once you've selected a network to register with, simply follow the registration instructions provided by that network.  
+
+Once you're registered, your network will send your login details – username and password – to you.  
+
+After we have confirmed your registration, your status on veins will be upgraded with the addition of your name to your Vein Number to indicate that you have registered with a network.  
+
+After that, you can sit back and monitor the number of people that register under you.  
+
+That's it.  
+
+![github projects feature](https://i0.wp.com/liftux.com/wp-content/uploads/2014/07/feature-dnd-columns-small.gif)
+  
+> Veins is on first come first serve basis – any person behind you in the Sign Up mode can register before you, the same way you can register before some people in front of you in the Sign Up mode.  
+
+You can [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) to get started.  
+
+Note: Sign up is free. You don’t pay anything to use the platform. 
+
+> Sign Up is not Registration: When you Sign Up on Vein, you're not required to register with any network(s). That means you're free to sign out any time you want, without registering with any network.                                                                                                     The person who signed up next after you is your follower and can be seen directly under you in your vein branch.  
+
+##The Registration process ,  
 
 1. Go to Projects  
 
-2. Then select the network you're registered with
+2. Then select the network you wish to register with (assuming you're singed up on multiple networks).  
 
-3. Copy out the person’s name, phone number and vein number. 
+3. Then pay in the registration fee required by the network into the our bank account.  
 
-4. Then pay the registration fee required by the network into the network’s bank account.  
+> You can make the payment via cash deposit or wireless bank transfer.  
 
-> You can make the payment via cash deposit or wireless bank transfer.
+4. We will complete your registration and send you your login details.
 
 That’s it.
 
 ## Rules of Registration:  
 
-When you receive a notification from Veins Admin that you are next in line for registration, and you suddenly change your mind about getting registered, all you need do is notify Veins Admin that you want to sign out and you will be signed out immediately. 
-
-> You will have to notify the Admin within at least 6 hours of receiving the notification that you are in line for registration. 
-This will enable us to move the person behind you into your position as the next in line for registration, instead of you. 
-
-### What happens if I don’t notify Admin within 6 hours?  
-
-You will be automatically registered by the person in front of you and you will receive a notification from Admin that you have been registered.  
-
-If after you've been notified of your registration, you fail to register your follower, then you will automatically be moved to an inactive vein branch, which means no person will be registered behind you.
- 
-> If this happens, and you may never be moved back into an active vein branch for registration, at least for another 6 months.
+If someone behind you in the Sign Up mode registers before you, it changes your Vein Number because your vein number indicates your position on the Veins platform.   
