@@ -1,6 +1,6 @@
 In most pyramid (ponzi) schemes, the fraudulent nature of the scheme is cloaked under some pretentious product or service offer.  
 
-However, because pyramid schemes are design to collapses on itself, the false growth soon stops when there are not enough people being recruited to keep paying out compensations.  
+However, because pyramid schemes, by design, are not sustainable, every pyramid scheme sooner or later to collapses on itself, the false growth soon stops when there are not enough people being recruited to keep paying out compensations.  
 
 At that point, what happens then is that a greater number of the people who got newly recruited - more that 87 percent of the network - lose their money.  
 
