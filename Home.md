@@ -38,7 +38,7 @@ This is why we created Veins - to help you see the big picture of network market
 
 ###If you don't plan to build a real business, joining a network will do you little good.  
 
-This is so important because prospecting activities leaves network marketers left little time and energy to take full advantage of their network's resources to grow their own customer base through sales, and build a reputation (brand) for themselves.  
+This is so important because prospecting activities leaves network marketers little time to take full advantage of their network's resources to grow their own customer base through sales, and build a reputation (brand) for themselves.  
 
 **_What if the quality or prices of their products/services are not that competitive?_**  
 
@@ -67,7 +67,7 @@ Here's how:
 
 * When you've made up your mind to join a particular network, you simply go ahead to pay the required entry fee to become a registered member of the network.  
 
-* If, on the other hand, you can decide not to register with any network.   
+* On the other hand, you can decide not to register with any network.   
 
 That's all there is to using Veins to join the networks you can use to build your dream business.  
 
