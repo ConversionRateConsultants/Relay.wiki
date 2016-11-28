@@ -1,0 +1,3 @@
+In most pyramid (ponzi) schemes, the true nature of the scheme is cloaked under some pretentious product or service offer but, as always, the false growth stops, and collapses on itself, with a greater number of the people - more that 87 percent of the network - losing their money. 
+
+> ###_To be able to continue paying out compensations, 70 percent or more of your network marketing company's revenue growth must be driven by sales of their product/service offers, and not by entry fees. This is what makes a network marketing operation legitimate._   
