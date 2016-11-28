@@ -2,23 +2,21 @@
 
 You’re right where you should be at this moment.  
 
-We'll quickly get down to business.
+We'll quickly get down to business.  
 
-So...
+##So... What’s Veins?
 
-## What’s Veins?
+Veins is a simple comparison platform designed to help intending prospects to decide which network to join.  
 
-Veins is a sponsorship aid platform designed to help network marketers.  
+Veins is not a network marketing company like H2i, G-Circle and the others.  
 
-It is not a network marketing company like H2i, G-Circle and the others.  
-
-What Veins does is sponsor you into any network of your choice to save you money and time.  
+Veins simply helps you secure a spot in one more networks you're checking out without registering with any of them.  
 
 ###What does that mean?  
 
 Basically, that means...  
 
-* You _never have to_ come up with the registration fee if you don't want to, and  
+* You _never have to_ register with any network if you don't want to, and  
 
 * You _never have to_ bother bringing people into your network if you don't want to.  
 
@@ -29,16 +27,16 @@ Veins takes care of both so you can enjoy the benefits of network marketing from
 In simple terms, you...
 
 - Avoid wasting your time and other people's time trying to drag them into your network. 
-- Enjoy the free you devote to other productive activities.  
-- Grow your downline with more people who fall in line behind you... of their own free will.
-- Climb to the top of your network much quicker and effortlessly...without really trying.  
-- Earn income...without having to engage in so many unnecessary networking activities.  
+- Gain free time you can devote to other productive activities.  
+- Have people fall in line behind you... of their own free will.
+- Get to the top of your network much quicker and effortlessly...without really trying.  
+- Enjoy residual income and other benefits of the networks you choose to register with.  
 
 If all of this makes networking sound like a lazy man's ticket to riches, then you missed the point!  
 
 By the way, it's how you manage the income you earn from your network that will determine whether you get rich. Network marketing WILL NOT MAKE YOU RICH !!  
 
-On the other hand, Veins takes the huge networking workload off you -- _giving you 100% freedom_.  
+On the other hand, what Veins does is take the huge networking workload off you -- _giving you 100% freedom_   
 
 So, then...  
 
