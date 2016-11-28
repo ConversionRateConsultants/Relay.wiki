@@ -13,8 +13,6 @@ It's that simple.
   
 > Veins is on first come first serve basis – any person behind you in the Sign Up mode can register before you, the same way you can register before some people in front of you in the Sign Up mode.  
 
-You can [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) to get started.  
-
-Note: Sign up is free. You don’t pay anything to use the platform. 
+You can [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) to get started. Sign up is free. You don’t pay anything to use the platform. 
 
 Note: Sign Up is not Registration: When you Sign Up on Vein, you're not required to register with any network(s). That means you're free to sign out any time you want, without registering with any network.
