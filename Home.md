@@ -73,7 +73,7 @@ Here's how:
 
 * The Veins Rerun system ensures that every Veins user makes it to the top of every network they register with. 
 
-That's all there is to using Veins to join the networks you can use to build your dream business.  
+That's basically how you can use Veins to join the networks you can use to build your dream business.  
 
 [Sign Up](https://docs.google.com/forms/d/e/1FAIpQLSdpKtEp6STxCcGiGAFnT6-dKbuleLcnvDRWaJ3bD7T3p0Q5dg/viewform) now.  
 
