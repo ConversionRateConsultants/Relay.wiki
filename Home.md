@@ -8,7 +8,7 @@ We'll quickly get down to business.
 
 Veins is not a network marketing company like H2i, G-Circle and the others.  
 
-Veins is a comparison platform that helps intending prospects to compare the referral networks they're interested in before joining the networks they like the most.  
+Veins is a network comparison platform that helps intending prospects to compare the referral networks they're interested in before joining the networks they like the most.  
 
 ###What does that mean?  
 
@@ -26,48 +26,52 @@ In simple terms,
 - You avoid wasting your time and other people's time trying to drag them into your network.  
 - You move to the top of your network much quicker and effortlessly...without really trying.  
 
-##Network marketing WILL NOT MAKE YOU RICH!!  
+However...  
 
-If what you've read so far makes networking marketing sound like a lazy man's ticket to riches, then you missed the point!  
+##Network marketing WILL NOT MAKE YOU RICH!!  
 
 What will ultimately determine your net worth is how you manage your network's resources, and not the compensations you earn from your network.  
 
 The compensations (referral bonuses and awards) are meant to motivate you to take advantage of your network's resources - people, knowledge base, training, products, services, tools, bonuses, etc - to build your own customer base, so that you will have a thriving private business after you exit the network.
 
-This is why we created Veins - to help you see the big picture of network marketing and to make that picture your reality.  
+This is why we created Veins - to help you see the goal of network marketing and to make that goal your reality.  
 
-###If you don't plan to build a real business, joining a network will do you little good.  
+So...
 
-This is so important because prospecting activities leaves network marketers little time to take full advantage of their network's resources to grow their own customer base through sales, and build a reputation (brand) for themselves.  
+###If you don't plan to build a real business, network marketing is not for you.  
 
-**_What if the quality or prices of their products/services are not that competitive?_**  
+Network marketing is not some salary earning scheme for people who don't want to work.  
+
+This is so important because prospecting leaves network marketers little time to take full advantage of their network's resources to grow their own customer base through sales, and build a reputation (brand) for themselves.  
+
+But...
+
+**_What if the quality or prices of the network's products/services are not that competitive?_**  
 
 If you're convinced that not many people will want to keep buying and using the network's products or services, then don't join the network. Non-competitive products/services is a sign that the network could be an illegal pyramid (ponzi) scheme, meaning it won't last long.  
 
 **Fortunately for our platform's users...**  
 
-We have limited your selection of networks only to those that meet the international legal requirements for operating a multilevel marketing company.  
+We have limited our selection of networks you can register with only to those that meet the international legal requirements for operating a multilevel marketing company.  
 
-So, you'll never have to worry about mistakenly losing your money in a pyramid scheme.
+That means you'll never have to worry about mistakenly losing your money in a pyramid scheme.
 
 Here's a screenshot of what our platform looks like with our users: 
 
 ![https://www.google.com.ng/search?q=github+projects+features&biw=1366&bih=600&site=webhp&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiDrNyD4aTQAhVlDsAKHSh1CgQQ_AUIBigB#q=github%20projects%20features&tbm=isch&tbs=rimg%3ACe20oqtpe93rIjjOHDi0N0fp0XvMrndr6ldZIf9wy1JCBHZ33xqukbr7jgPnSXC-swDUclsb0sX0EqF6YCYcXi4slioSCc4cOLQ3R-nREUX7XxY0vwvnKhIJe8yud2vqV1kRI-QAatcIGBgqEgkh_13DLUkIEdhEEp0AaceRL0yoSCXffGq6RuvuOEZvDp9agyw4dKhIJA-dJcL6zANQR_1b4tn1dWqdEqEglyWxvSxfQSoRGBRLQmHfXbkyoSCXpgJhxeLiyWEYGH1ay8yXSS&imgrc=p8GtFwAFDkoFmM%3A](https://camo.githubusercontent.com/add1278c56a9764a57f83b44daf8013dcba53dbc/68747470733a2f2f643165393736776f6637716370352e636c6f756466726f6e742e6e65742f76312f696d616765732f6d61726b6574696e672f666561747572652d2d646e642d61737369676e2d2d736d616c6c2e676966)  
 
 
-## How does Veins take the uncertainty and risk out of network marketing?
+## How does Veins take the uncertainty and risk out of network marketing?  
 
-Here's how:
+Here's how:  
 
-* Veins allows you to enter the Sign Up mode to indicate your interest in one or more network without registering.  
+* You Sign Up to indicate your interest in comparing one or more networks without registering.  
 
-* In Sign Up mode, you're able to compare the performance of the networks you're considering to join.  
+* In Sign Up mode, you can compare the performance of the networks you're considering to join.  
 
-* After comparing, you simply join the network that has more people constantly flooding into it.  
+* When you finally choose a network to register with, you simply pay the required entry fee to become a registered member of that network. On the other hand, you're free to decide not to register with any network.  
 
-* When you've made up your mind to join a particular network, you simply go ahead to pay the required entry fee to become a registered member of the network.  
-
-* On the other hand, you can decide not to register with any network.   
+* The Veins Rerun system ensures that every Veins user makes it to the top of every network they register with. 
 
 That's all there is to using Veins to join the networks you can use to build your dream business.  
 
