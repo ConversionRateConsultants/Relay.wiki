@@ -4,7 +4,7 @@ Relay is an online platform hosted on Github by Conversion Rate Consultants, an 
 
 Relay enables you to fully leverage the unique resources available in your network to successfully build an independent business with a loyal customer base, without sourcing these resources from scratch.  
 
-Our Relay system focuses you on using your network as a springboard to launch and build your own independent business so that you don't end up expect your network to take care of you. This is important because your network will not continue paying you compensations forever.  
+Our Relay system focuses you on using your network as a springboard to launch and build your own independent business so that you don't end up expecting your network to take care of you. This is important because your network will not continue paying you compensations forever.  
 
 So...
 
@@ -21,8 +21,6 @@ In simple terms, using the Relay platform means
 a. You get help that enables you to make the shift from network marketer to successful entrepreneur/business owner. A shift that most network marketers are unaware of as the primary purpose of participating in a networking marketing program.  
   
 b. You _never_ have to depend on your personal efforts to climb to the top of your network. The Relay system enables you to achieve that much quicker and effortlessly, without really trying. Ultimately, this makes the goal (a) much easier to achieve.  
-
-However...  
 
 ##Network marketing compensations WILL NOT MAKE YOU RICH!!  
 
