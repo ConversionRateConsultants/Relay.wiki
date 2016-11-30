@@ -1,11 +1,11 @@
 # Welcome to Relay!  
 
-You’re right where you should be at this moment.  
+Whether you're a network marketer or you're considering joining one of the numerous referral (mlm) networks out there, one thing should always be at the back of your mind; and that is, Networks come and go (although a few like GNLD have been around for decades).  
 
-We'll quickly get down to business.  
+So, what you should be focused on is not which network will be around long enough to allow you earn above N1m in compensations and bonuses; your focus should be on how well you are able to leverage (take advantage of) your network's resources - fellow networkers, time, training, online marketing systems, etc.  
 
-Networks come and go (although a few like GNLD have been around for decades) but how well you leverage (take advantage of) your network's resources - fellow networkers, time, training, online marketing systems, etc - will determine what you make out of all the compensations you're paid long after you're dropped from the network or the network stops operations.  
+Leverage will determine what you make out of all the compensations you're paid long after you're dropped from the network or after your network's operations end.  
 
-At our Relay Academy (RA), we help you to leverage your network to ###_1. grow a loyal customer base_ and ###_2. build a recognizable and respectable business brand_ - all without starting from scratch.  
+At our Leverage Academy (LA), we teach you how to use the Relay to take tap your network's key resources for _1. growing a loyal customer base_ and _2. building a recognizable and respectable business brand_ - all without starting from scratch.   
 
-Using the Relay strategy is all about fast-tracking business growth and building lasting wealth. 
+See [How Relay works?](https://github.com/ConversionRateConsultants/Relay/wiki/How-does-the-Relay-work%3F/)
