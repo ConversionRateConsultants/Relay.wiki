@@ -1,22 +1,24 @@
 Relay is not a referral (mlm) network; It's not like H2i, G-Circle and the others.  
 
-Relay is a network comparison platform that helps intending prospects to compare the referral networks they're interested in before joining the networks they like the most.  
+Relay is a platform that helps both networks marketers and intending network marketer to manage their participationon referral networks in order to be able to fully leverage the unique resources available in networks towards building a successful independent business with a loyal customer base.  
 
-###What does that mean?  
+Our Relay system focuses you on using your network as a springboard to launch and build your own independent business instead on making you become 100% dependent on compensations paid out to you by your network.  
 
-Basically, that means...  
+So...
 
-* You _never have to_ register with any network if you don't want to, and  
+###What are some of the features of the Relay platform?  
 
-* People fall in line behind you... of their own free will.  
+* You can use the Relay platform to compare networks you're considering joining without registering with any of them if you don't want to, and  
 
-###How does this help?
+* You never have to go looking for people to join your network. People fall in line behind you, of their own free will.  
 
-In simple terms,  
+###What does this mean for network marketers and intending network marketers?
 
-- You enjoy residual income and other benefits of the networks you choose to register with.  
-- You avoid wasting your time and other people's time trying to drag them into your network.  
-- You move to the top of your network much quicker and effortlessly...without really trying.  
+In simple terms, using the Relay platform means 
+
+- You get help that enables you to make the shift from network marketer to successful entrepreneur/business owner. A shift that most network marketers are unaware of as the primary purpose of participating in a networking marketing program.  
+  
+- You _never_ have to depend on your personal efforts to move you to the top of your network. The Relay system on Github enables you to achieve that much quicker and effortlessly, without really trying. This makes achieving the first goal much easier.  
 
 However...  
 
@@ -24,29 +26,15 @@ However...
 
 What will ultimately determine your net worth is how you leverage your network's resources, and not the compensations you earn from your network.  
 
-The compensations (referral bonuses and awards) are meant to motivate you to take advantage of your network's resources - people, knowledge base, training, products, services, tools, bonuses, etc - to build your own customer base, so that you will have a thriving private business after you exit the network.
+The compensations (referral bonuses and awards) are meant to motivate you to take advantage of your network's resources - people, knowledge base, training, products, services, tools, bonuses, etc - to build your own customer base, so that you will have a thriving private business after you exit the network.  
 
-This is why we created the Relay - to help you see the goal of network marketing and to make that goal your reality.  
+So...  
 
-So...
+The purpose of Network marketing is not to provide some never-ending salary earning scheme for you. In case you never thought about it, 98% of networks around today would be gone within 3 years.  
 
-###If you don't plan to build a real business, network marketing is not for you.  
+> ##If you don't plan to build a real business, network marketing is not for you.  
 
-Network marketing is not some salary earning scheme for people who don't want to work.  
-
-This is so important because prospecting leaves network marketers little time to take full advantage of their network's resources to grow their own customer base through sales, and build a reputation (brand) for themselves.  
-
-But...
-
-**_What if the quality or prices of the network's products/services are not that competitive?_**  
-
-If you're convinced that not many people will want to keep buying and using the network's products or services, then don't join the network. Non-competitive products/services is a sign that the network could be an illegal pyramid (ponzi) scheme, meaning it won't last long.  
-
-**Fortunately for our platform's users...**  
-
-We have limited our selection of networks you can register with only to those that meet the international legal requirements for operating a multilevel marketing company.  
-
-That means you'll never have to worry about mistakenly losing your money in a pyramid scheme.
+This is so important because prospecting leaves network marketers little time to take full advantage of their network's resources to grow their own customer base, and build a reputation (brand) for themselves.  
 
 Here's a screenshot of what the Relay platform looks like with our users: 
 
