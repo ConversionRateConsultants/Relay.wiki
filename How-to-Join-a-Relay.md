@@ -1,10 +1,10 @@
-## How to Join a Relay (Get Registered with a Network)  
+## How to Join a Relay (Register with a Network)  
 
 Once you have selected a network (project) you'd like to register with,  
 
 1. Open the Network's Relay Project on Github.  
 
-2. Select the Relay Root User whose relay you'd like to join. Copy the Relay name.  
+2. Select the Relay Root User whose relay you'd like to join.  
 
 3. Text your phone number and the network to the Relay Root User.  
 
@@ -16,7 +16,7 @@ Once you're registered, your network will send your login details – username a
 
 After Admin confirms your registration from your direct uplink in your network, you will be given a Relay number.  
 
-After that, you will be enrolled into the Relay Academy to help you leverage your network's resources for building your dream business.  
+After that, you will be enrolled in the Relay Academy, free, to help you leverage your network's resources for building your dream business.  
 
 That's it.  
 
