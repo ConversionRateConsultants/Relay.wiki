@@ -10,7 +10,7 @@ So...
 
 ###What are some of the features of the Relay platform?  
 
-* You can use the Relay platform to compare networks you're considering joining without registering with any of them if you don't want to. This is called sitting on the Fence.  
+* You can use the Relay platform to compare networks you're considering joining without registering with any of them if you don't want to. This is known as [Sitting on the Fence](https://github.com/ConversionRateConsultants/Veins/wiki/How-to-sit-on-the-fence/)  
 
 * You never have to go looking for people to join your network. People fall in line behind you, of their own free will.  
 
@@ -36,7 +36,7 @@ So, yes... networks provide a limited opportunity. But the real opportunities pr
 
 > ##If you don't plan to build a real business, network marketing is not for you.  
 
-This is so important because prospecting leaves network marketers little time to take full advantage of their network's resources to grow their own customer base, and build a reputation (brand) for themselves.  
+This is so important because prospecting (looking for people to join your network) leaves you little time to take full advantage of your network's resources to grow your own customer base, and build a reputation (brand) for your business.  
 
 Here's a screenshot of what the Relay platform looks like with users: 
 
