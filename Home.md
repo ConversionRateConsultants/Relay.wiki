@@ -2,7 +2,7 @@
 
 Whether you're a network marketer or you're considering joining one of the numerous referral (mlm) networks out there, one thing should always be at the back of your mind; and that is, Networks come and go (although a few like GNLD have been around for decades).  
 
-So, your focus should not be on the joining the network that provides the easiest and fastest means of making N5m in compensations and bonuses;  
+So, your focus should not be on the joining the network that provides the easiest and fastest means of making N5m in referral bonuses;  
 
 Your focus should be on how well you are able to leverage (take advantage of) your network's free resources - experienced networkers, training, online marketing systems, etc, to build your own successful business.  
 
