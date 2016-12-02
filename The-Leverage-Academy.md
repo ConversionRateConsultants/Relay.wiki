@@ -1,4 +1,6 @@
-At [The Leverage Academy](http://www.facebook.com/groups/relaypower/), intending network marketers and network marketers from various mlm networks participate in our 12-week free business building program known as the Spin Off Business program 
+At [The Leverage Academy](http://www.facebook.com/groups/relaypower/), intending network marketers and network marketers from various mlm networks participate in our 12-week free business building program known as the Spin Off Business program.  
+
+> A spin off is the creation of an independent business through an existing company or division of a parent company.
 
 During the first semester of the duration, the participants are taken through the principles of ethical network marketing which includes how to handle their primary responsibilities in network marketing towards themselves, their relationships, the public and the mlm community.  
 
